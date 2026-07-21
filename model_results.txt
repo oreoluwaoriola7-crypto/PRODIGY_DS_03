@@ -1,0 +1,35 @@
+BANK MARKETING - DECISION TREE CLASSIFIER RESULTS
+==================================================
+
+Dataset shape: (41188, 21)
+Target distribution: {'no': 36548, 'yes': 4640}
+
+Best hyperparameters: {'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 10, 'min_samples_split': 20}
+Best CV F1 score: 0.4761
+
+Test Accuracy:  0.8664
+Test Precision: 0.4336
+Test Recall:    0.6078
+Test F1 Score:  0.5061
+Test ROC AUC:   0.7893
+
+Classification Report:
+              precision    recall  f1-score   support
+
+          No       0.95      0.90      0.92      9137
+         Yes       0.43      0.61      0.51      1160
+
+    accuracy                           0.87     10297
+   macro avg       0.69      0.75      0.71     10297
+weighted avg       0.89      0.87      0.88     10297
+
+Top 10 Feature Importances:
+nr.employed       0.707010
+cons.conf.idx     0.143548
+cons.price.idx    0.050996
+pdays             0.036352
+month             0.021793
+day_of_week       0.017255
+euribor3m         0.017041
+contact           0.005512
+campaign          0.000493
